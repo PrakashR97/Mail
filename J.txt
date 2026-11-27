@@ -1,0 +1,76 @@
+"The following CaseShield RAIU and SIU tables have been refreshed successfully."
++ "\r\n\r\n"
++ "RAIU Tables:"
++ "\r\n"
++ "--------------------------------------------------"
++ "\r\n"
++ "1. FR_RAIU_SANDBOX.CSH_RAIU_86599CCM_ACTIVITY_LOG_NOTES" + "\r\n"
++ "2. FR_RAIU_SANDBOX.CSH_RAIU_86599CCM_ACTIVITY_LOG" + "\r\n"
++ "3. FR_RAIU_SANDBOX.CSH_RAIU_86599CCM_AUDIT_CLAIM_FILE" + "\r\n"
++ "4. FR_RAIU_SANDBOX.CSH_RAIU_86599CCM_AUDIT" + "\r\n"
++ "5. FR_RAIU_SANDBOX.CSH_RAIU_86599CCM_CASE_OVERVIEW_TEST" + "\r\n"
++ "6. FR_RAIU_SANDBOX.CSH_RAIU_86599CCM_DOCUMENTS" + "\r\n"
++ "7. FR_RAIU_SANDBOX.CSH_RAIU_86599CCM_FINANCIALS" + "\r\n"
++ "8. FR_RAIU_SANDBOX.CSH_RAIU_86599CCM_LEAD_DETAILS_DESC" + "\r\n"
++ "9. FR_RAIU_SANDBOX.CSH_RAIU_86599CCM_LEAD_DETAILS" + "\r\n"
++ "10. FR_RAIU_SANDBOX.CSH_RAIU_86599CCM_LINKED_CASES" + "\r\n"
++ "11. FR_RAIU_SANDBOX.CSH_RAIU_86599CCM_MANAGER" + "\r\n"
++ "12. FR_RAIU_SANDBOX.CSH_RAIU_86599CCM_OVERVIEW" + "\r\n"
++ "13. FR_RAIU_SANDBOX.CSH_RAIU_86599CCM_PARTICIPANT" + "\r\n"
++ "14. FR_RAIU_SANDBOX.CSH_RAIU_86599CCM_REFERRAL"
++ "\r\n\r\n"
++ "SIU Tables:"
++ "\r\n"
++ "--------------------------------------------------"
++ "\r\n"
++ "1. FR_SIU_SANDBOX.CSH_SIU_86599CCM_ACTIVITY_LOG_NOTES" + "\r\n"
++ "2. FR_SIU_SANDBOX.CSH_SIU_86599CCM_ACTIVITY_LOG" + "\r\n"
++ "3. FR_SIU_SANDBOX.CSH_SIU_86599CCM_AUDIT_CLAIM_FILE" + "\r\n"
++ "4. FR_SIU_SANDBOX.CSH_SIU_86599CCM_AUDIT" + "\r\n"
++ "5. FR_SIU_SANDBOX.CSH_SIU_86599CCM_CASE_OVERVIEW_TEST" + "\r\n"
++ "6. FR_SIU_SANDBOX.CSH_SIU_86599CCM_DOCUMENTS" + "\r\n"
++ "7. FR_SIU_SANDBOX.CSH_SIU_86599CCM_FINANCIALS" + "\r\n"
++ "8. FR_SIU_SANDBOX.CSH_SIU_86599CCM_LEAD_DETAILS_DESC" + "\r\n"
++ "9. FR_SIU_SANDBOX.CSH_SIU_86599CCM_LEAD_DETAILS" + "\r\n"
++ "10. FR_SIU_SANDBOX.CSH_SIU_86599CCM_LINKED_CASES" + "\r\n"
++ "11. FR_SIU_SANDBOX.CSH_SIU_86599CCM_MANAGER" + "\r\n"
++ "12. FR_SIU_SANDBOX.CSH_SIU_86599CCM_OVERVIEW" + "\r\n"
++ "13. FR_SIU_SANDBOX.CSH_SIU_86599CCM_PARTICIPANT" + "\r\n"
++ "14. FR_SIU_SANDBOX.CSH_SIU_86599CCM_REFERRAL"
++ "\r\n\r\n"
++ "Thanks," + "\r\n"
++ "SSIS Team"
+
+
+
+
+CaseShield - RAIU and SIU Tables Refresh Completed
+
+
+
+"Hi Team,"
++ "\r\n\r\n"
++ "The CaseShield RAIU and SIU tables refresh process has encountered an error."
++ "\r\n\r\n"
++ "Error Details:"
++ "\r\n"
++ "--------------------------------------------------"
++ "\r\n"
++ "Package Name: " + @[System::PackageName]
++ "\r\n\r\n"
++ "Failed Task: " + @[System::SourceName]
++ "\r\n\r\n"
++ "Error Code: " + (DT_WSTR,20)@[System::ErrorCode]
++ "\r\n\r\n"
++ "Error Message: " + @[System::ErrorDescription]
++ "\r\n\r\n"
++ "Error Time: " + (DT_WSTR,30)GETDATE()
++ "\r\n"
++ "--------------------------------------------------"
++ "\r\n\r\n"
++ "Please review the error and take the necessary action."
++ "\r\n\r\n"
++ "Thanks,"
++ "\r\n"
++ "SSIS Team"
+
